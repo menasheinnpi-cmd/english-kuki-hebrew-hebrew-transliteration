@@ -1,0 +1,185 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,Big,Alen,גָּדוֹל,Gadol,Descriptive - Size
+2,Gigantic,Alentah,עֲנָקִי,Anaki,Descriptive - Size
+3,Huge,Tamtah,עֲנָק,Anak,Descriptive - Size
+4,Microscopic,microscop bouva kimuthei,מִיקְרוֹסְקוֹפִּי,Mikroskopi,Descriptive - Size
+5,Minuscule,Aneotah,מִזְעָרִי,Miz'ari,Descriptive - Size
+6,Petite,Anemtah,קְטַנְטֹנֶת,Ktantonet,Descriptive - Size
+7,Short,Achom,נָמוּךְ,Namuch,Descriptive - Size
+8,Small,Aneo,קָטָן,Katan,Descriptive - Size
+9,Tall,Asang,גָּבוֹהַּ,Gavoha,Descriptive - Size
+10,Tiny,Lhomcha,זָעִיר,Za'ir,Descriptive - Size
+11,Towering,Sangpitah,מִתְנַשֵּׂא,Mitnase,Descriptive - Size
+12,Vast,Munlentah,עָצוּם,Atzum,Descriptive - Size
+13,Crooked,Akon,עָקֹם,Akom,Descriptive - Shape
+14,Curved,Alum-makon,מְעֻקָּל,Me'ukal,Descriptive - Shape
+15,Flat,Anamsel,שָׁטוּחַ,Sh'tuach,Descriptive - Shape
+16,Hollow,Ahomsung,חָלוּל,Chalul,Descriptive - Shape
+17,Jagged,Aphon,מְשֻׁנָּן,Meshunan,Descriptive - Shape
+18,Narrow,Alangto a chom,צַר,Tzar,Descriptive - Shape
+19,Oval,Ajom,אֹבָלִי,Ovali,Descriptive - Shape
+20,Round,Alum,עָגֹל,Agol,Descriptive - Shape
+21,Spherical,Tengchamuh-bang,כַּדּוּרִי,Kaduri,Descriptive - Shape
+22,Square,Aningli kibang,מְרֻבָּע,Meruba,Descriptive - Shape
+23,Straight,Ajangpet,יָשָׁר,Yashar,Descriptive - Shape
+24,Wide,Alitdan,רָחָב,Rachav,Descriptive - Shape
+25,Attractive,Deiumtah,מוֹשֵׁךְ,Moshech,Descriptive - Appearance
+26,Beautiful,Ahoi,יָפֶה,Yafe,Descriptive - Appearance
+27,Elegant,Umchan hoi,אֵלֶגַנְטִי,Eleganti,Descriptive - Appearance
+28,Glamorous,Deiumval,זוֹהֵר,Zoher,Descriptive - Appearance
+29,Messy,Athangdehduh,מְבֻלְגָּן,Mevulgan,Descriptive - Appearance
+30,Neat,Akitupsel,מְסֻדָּר,Mesudar,Descriptive - Appearance
+31,Plain,Beichakhen,פָּשׁוּט,Pashut,Descriptive - Appearance
+32,Rugged,Ngaplal neilou,מְחֻסְפָּס,Mechuspas,Descriptive - Appearance
+33,Scruffy,kituplou,מְרֻשָּׁל,Merushal,Descriptive - Appearance
+34,Shabby,Chavei/donlou va um,מְרֻפָּט,Merupat,Descriptive - Appearance
+35,Spotless,Thengsel,נָקִי לְגַמְרֵי,Naki Le'gamrei,Descriptive - Appearance
+36,Ugly,Amelse,מְכֹעָר,Mecho'ar,Descriptive - Appearance
+37,Amber,Sumeng rong,עַנְבָּר,Anbar,Descriptive - Color
+38,Black,Avom,שָׁחֹר,Shachor,Descriptive - Color
+39,Blue,Vaanrong,כָּחֹל,Kachol,Descriptive - Color
+40,Crimson,Asanpeleh,אַרְגָּמָן,Argaman,Descriptive - Color
+41,Golden,Sanarong,זָהָב,Zahav,Descriptive - Color
+42,Gray,Jongrong,אָפֹר,Afor,Descriptive - Color
+43,Green,A eng,יָרֹק,Yarok,Descriptive - Color
+44,Ivory,Ha rong,שֶׁנְהָב,Shenhav,Descriptive - Color
+45,Orange,Komla rong,כָּתֹם,Katom,Descriptive - Color
+46,Purple,Asandup,סָגֹל,Sagol,Descriptive - Color
+47,Red,Asan,אָדֹם,Adom,Descriptive - Color
+48,Turquoise,Vaanrong eng,טֻרְקִיז,Turkis,Descriptive - Color
+49,White,Akang,לָבָן,Lavan,Descriptive - Color
+50,Yellow,Ankam rong,צָהֹב,Tzahov,Descriptive - Color
+51,Bright,Avah,בָּהִיר,Bahir,Descriptive - Light & Clarity
+52,Dark,Muthim,חָשׁוּךְ,Chashuch,Descriptive - Light & Clarity
+53,Dim,Athim,עָמוּם,Amum,Descriptive - Light & Clarity
+54,Dull,Ajing,עָמוּם,Amum,Descriptive - Light & Clarity
+55,Gloomy,Nupsalou,קוֹדֵר,Koder,Descriptive - Light & Clarity
+56,Glowing,Asalvah,זוֹהֵר,Zoher,Descriptive - Light & Clarity
+57,Opaque,Kimupeilou,אָטוּם,Atum,Descriptive - Light & Clarity
+58,Pale,vahphalap,חִוֵּר,Chiver,Descriptive - Light & Clarity
+59,Radiant,Havah a vah,קוֹרֵן,Koren,Descriptive - Light & Clarity
+60,Shiny,Anel,מַבְרִיק,Mavrik,Descriptive - Light & Clarity
+61,Transparent,Kimupei,שָׁקוּף,Shakuf,Descriptive - Light & Clarity
+62,Vivid,Ahina kicheh,חַי,Chai,Descriptive - Light & Clarity
+63,Ambitious,Tupledoinei,שַׁאֲפְתָן,Sha'aftan,Descriptive - Positive Traits
+64,Brave,Ahangsan,אַמִּיץ,Amitz,Descriptive - Positive Traits
+65,Cheerful,Mikipasahthem,עַלִּיז,Aliz,Descriptive - Positive Traits
+66,Clever,Aching,חָכָם,Chacham,Descriptive - Positive Traits
+67,Generous,Akihongphal,נָדִיב,Nadiv,Descriptive - Positive Traits
+68,Gentle,Numnem,עָדִין,Adin,Descriptive - Positive Traits
+69,Honest,Thutahchoi,יָשָׁר,Yashar,Descriptive - Positive Traits
+70,Kind,Khotona/Nunnem,טוֹב לֵב,Tov Lev,Descriptive - Positive Traits
+71,Loyal,Akitah,נֶאֱמָן,Ne'eman,Descriptive - Positive Traits
+72,Patient,kitutangjou/mivengtup,סַבְלָנִי,Savlan,Descriptive - Positive Traits
+73,Polite,Umchanhoi,מְנֻמָּס,Menumas,Descriptive - Positive Traits
+74,Witty,Mantohvah,שְׁנוּן,Shenun,Descriptive - Positive Traits
+75,Arrogant,Thangthiphat,יָהִיר,Yahir,Descriptive - Negative Traits
+76,Cowardly,Mikivenghat,פַּחְדָן,Pachdan,Descriptive - Negative Traits
+77,Cruel,suganthei,אַכְזָרִי,Achzari,Descriptive - Negative Traits
+78,Dishonest,Milhemchavei,לֹא יָשָׁר,Lo Yashar,Descriptive - Negative Traits
+79,Greedy,Mikipopse,חַמְדָן,Chamdan,Descriptive - Negative Traits
+80,Grumpy,Lhasevah,רַגְזָן,Ragzan,Descriptive - Negative Traits
+81,Jealous,Athangse,קַנָּאִי,Kanai,Descriptive - Negative Traits
+82,Lazy,Thase,עָצֵל,Atzel,Descriptive - Negative Traits
+83,Reckless,Khohsahna neiloumi,פָּזִיז,Paziz,Descriptive - Negative Traits
+84,Rude,Umchanhelou,גַּס,Gas,Descriptive - Negative Traits
+85,Selfish,Michip,אֶגוֹאִיסְט,Egoist,Descriptive - Negative Traits
+86,Stubborn,Seingailou,עַקְשָׁן,Akshan,Descriptive - Negative Traits
+87,Angry,Lunghan na,כּוֹעֵס,Ko'es,Descriptive - Emotions & Moods
+88,Anxious,henomval,חָרֵד,Chared,Descriptive - Emotions & Moods
+89,Calm,Heinem/thipchet,רָגוּעַ,Ragu'a,Descriptive - Emotions & Moods
+90,Confused,Hethemtheilou,מְבֻלְבָּל,Mevulbal,Descriptive - Emotions & Moods
+91,Excited,Thanomval,נִרְגָּשׁ,Nirgash,Descriptive - Emotions & Moods
+92,Exhausted,Thacholval,תָּשׁוּשׁ,Tashush,Descriptive - Emotions & Moods
+93,Happy,Kipana,שָׂמֵחַ,Sameach,Descriptive - Emotions & Moods
+94,Lonely,Changkhatpu/pi,בּוֹדֵד,Boded,Descriptive - Emotions & Moods
+95,Nervous,Kisonglal,עַצְבָּנִי,Atzban,Descriptive - Emotions & Moods
+96,Proud,kilitsah,גֵּאֶה,Ge'e,Descriptive - Emotions & Moods
+97,Sad,Lhasetna,עָצוּב,Atzuv,Descriptive - Emotions & Moods
+98,Thrilled,Kipahval,נִלְהָב,Nilhav,Descriptive - Emotions & Moods
+99,Blunt,Amol,קֵהֶה,Kehe,Descriptive - Texture
+100,Bumpy,Phonthethu,מְהַמֵּר,Mehamer,Descriptive - Texture
+101,Coarse,Nambehlou,גַּס,Gas,Descriptive - Texture
+102,Fuzzy,Nemchet,פַּרְוָתִי,Parvati,Descriptive - Texture
+103,Hard,Atah,קָשֶׁה,Kashe,Descriptive - Texture
+104,Rough,Aphon,מְחֻסְפָּס,Mechuspas,Descriptive - Texture
+105,Sharp,Ahem,חַד,Chad,Descriptive - Texture
+106,Silky,Nampet,מְשִׁי,Meshi,Descriptive - Texture
+107,Slippery,Anal,חָלַקְלַק,Chalaklak,Descriptive - Texture
+108,Smooth,Ajol,חָלָק,Chalak,Descriptive - Texture
+109,Soft,Anem,רַךְ,Rach,Descriptive - Texture
+110,Sticky,Sasah,דָּבִיק,Davik,Descriptive - Texture
+111,Wooden,Thinga kon,מֵעֵץ,Me'etz,Descriptive - Texture
+112,Boiling,Asou,רוֹתֵחַ,Roteach,Descriptive - Temperature
+113,Cold,Adap,קַר,Kar,Descriptive - Temperature
+114,Cool,Adapheo,קָרִיר,Karir,Descriptive - Temperature
+115,Damp,Achethim,לַח,Lach,Descriptive - Temperature
+116,Dry,Ago,יָבֵשׁ,Yavesh,Descriptive - Temperature
+117,Freezing,Dapval,קוֹפֵא,Kofe,Descriptive - Temperature
+118,Hot,Asa,חַם,Cham,Descriptive - Temperature
+119,Humid,Twihu,לַח,Lach,Descriptive - Temperature
+120,Icy,Buhbang,קַרְחִי,Karchi,Descriptive - Temperature
+121,Scorching,Asaval,לוֹהֵט,Lohet,Descriptive - Temperature
+122,Warm,Alum,חָמִים,Chamim,Descriptive - Temperature
+123,Wet,Ache,רָטֹב,Ratov,Descriptive - Temperature
+124,Bitter,Akha,מַר,Mar,Descriptive - Taste
+125,Bland,Atuilou,תָּפֵל,Tafel,Descriptive - Taste
+126,Fresh,Athahleh,טָרִי,Tari,Descriptive - Taste
+127,Rich,Ahousa,עָשִׁיר,Ashir,Descriptive - Taste
+128,Salty,A el,מָלוּחַ,Maluach,Descriptive - Taste
+129,Savory,Elthim,מָלוּחַ,Maluach,Descriptive - Taste
+130,Sour,Athuh,חָמוּץ,Chamutz,Descriptive - Taste
+131,Spicy,Athah,חָרִיף,Charif,Descriptive - Taste
+132,Stale,Aluisa,יָשָׁן,Yashan,Descriptive - Taste
+133,Sweet,Alhum,מָתוֹק,Matok,Descriptive - Taste
+134,Tangy,Athuhthim,חָמוּץ,Chamutz,Descriptive - Taste
+135,Zesty,Tuival,חָרִיף,Charif,Descriptive - Taste
+136,Aromatic,Ngailutnam,אֲרוֹמָטִי,Aromati,Descriptive - Smell
+137,Earthy,Leisetnam,אַדְמָתִי,Admati,Descriptive - Smell
+138,Floral,Pahcha a kijempah,פִּרְחוֹנִי,Pirchoni,Descriptive - Smell
+139,Foul,Dan toh kikal,מַסְרִיחַ,Masriach,Descriptive - Smell
+140,Fragrant,Namtuisel,רֵיחָנִי,Reichani,Descriptive - Smell
+141,Fresh,Athahnam,רַעֲנָן,Ra'anan,Descriptive - Smell
+142,Musty,Uinam,מְעֻפָּשׁ,Me'upash,Descriptive - Smell
+143,Perfumed,Namtui,מְבֻשָּׂם,Mevusam,Descriptive - Smell
+144,Pungent,Anamhoisel,חָרִיף,Charif,Descriptive - Smell
+145,Putrid,Anche senam,רָקוּב,Rakuv,Descriptive - Smell
+146,Smoky,Berikhunam,מְעֻשָּׁן,Me'ushan,Descriptive - Smell
+147,Stinky,Namse,מַסְרִיחַ,Masriach,Descriptive - Smell
+148,Deafening,ginhatval,מַחֲרִישׁ אָזְנַיִם,Macharish Oznayim,Descriptive - Sound - Volume & Tone
+149,Harsh,Ngaihahsa,צוֹרֵם,Tsorem,Descriptive - Sound - Volume & Tone
+150,Loud,Ahagin,רָם,Ram,Descriptive - Sound - Volume & Tone
+151,Melodic,Ngainom um,מַנְגִּינָה,Mangina,Descriptive - Sound - Volume & Tone
+152,Muffled,kijatheilou,עָמוּם,Amum,Descriptive - Sound - Volume & Tone
+153,Noisy,Ginseval,רַעֲשָׁנִי,Ra'ashani,Descriptive - Sound - Volume & Tone
+154,Quiet,Athip,שָׁקֵט,Shaket,Descriptive - Sound - Volume & Tone
+155,Raspy,Ngaihahsa,צָרוּד,Tzarud,Descriptive - Sound - Volume & Tone
+156,Rhythmic,la awngai,קִצְבִּי,Kitzbi,Descriptive - Sound - Volume & Tone
+157,Shrill,awkha,צוֹרֵם,Tsorem,Descriptive - Sound - Volume & Tone
+158,Silent,Thip-in,שָׁקֵט,Shaket,Descriptive - Sound - Volume & Tone
+159,Soothing,Misuntettut a pao,מַרְגִּיעַ,Margi'a,Descriptive - Sound - Volume & Tone
+160,Ancient,Golluilaija,עַתִּיק,Atik,Descriptive - Age & Speed
+161,Antique,Thillui,עַתִּיק,Atik,Descriptive - Age & Speed
+162,Elderly,Ahenho,קָשִׁישׁ,Kashish,Descriptive - Age & Speed
+163,Fast,Agang,מָהִיר,Mahir,Descriptive - Age & Speed
+164,Modern,Tukhang,מוֹדֶרְנִי,Moderni,Descriptive - Age & Speed
+165,New,Athah,חָדָשׁ,Chadash,Descriptive - Age & Speed
+166,Old,Ahen,זָקֵן,Zaken,Descriptive - Age & Speed
+167,Rapid,Gangchal,מָהִיר,Mahir,Descriptive - Age & Speed
+168,Recent,Tuthah a,אַחֲרוֹן,Acharon,Descriptive - Age & Speed
+169,Slow,Angan,אִטִּי,Iti,Descriptive - Age & Speed
+170,Sluggish,Nomheo cha che,אִטִּי,Iti,Descriptive - Age & Speed
+171,Young,Khangthah,צָעִיר,Tza'ir,Descriptive - Age & Speed
+172,Bad,Ase,רַע,Ra,Descriptive - Condition & Quality
+173,Broken,Akeh,שָׁבוּר,Shavur,Descriptive - Condition & Quality
+174,Cheap,Amanbei,זוֹל,Zol,Descriptive - Condition & Quality
+175,Empty,Ahomkeo,רֵיק,Reik,Descriptive - Condition & Quality
+176,Expensive,Amanhah,יָקָר,Yakar,Descriptive - Condition & Quality
+177,Fragile,Suhkehbei,שָׁבִיר,Shavir,Descriptive - Condition & Quality
+178,Full,Adimset,מָלֵא,Male,Descriptive - Condition & Quality
+179,Good,Apha,טוֹב,Tov,Descriptive - Condition & Quality
+180,Healthy,Adamthei,בָּרִיא,Bari,Descriptive - Condition & Quality
+181,Poor,Avaicha,עָנִי,Ani,Descriptive - Condition & Quality
+182,Rich,Ahousa,עָשִׁיר,Ashir,Descriptive - Condition & Quality
+183,Sick,Adamlou,חוֹלֶה,Chole,Descriptive - Condition & Quality
+184,Sturdy,Tahlheng,חָזָק,Chazak,Descriptive - Condition & Quality
