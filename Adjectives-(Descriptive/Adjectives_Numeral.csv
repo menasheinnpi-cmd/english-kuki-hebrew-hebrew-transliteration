@@ -1,0 +1,57 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,Eight,get,שְׁמוֹנָה,Shmona,Numeral - Definite - Cardinal
+2,Eighty,Somget,שְׁמוֹנִים,Shmonim,Numeral - Definite - Cardinal
+3,Fifty,Somnga,חֲמִשִּׁים,Chamishim,Numeral - Definite - Cardinal
+4,Five,Nga,חֲמִשָּׁה,Chamisha,Numeral - Definite - Cardinal
+5,Forty,Somli,אַרְבָּעִים,Arba'im,Numeral - Definite - Cardinal
+6,Four,Li,אַרְבָּעָה,Arba'a,Numeral - Definite - Cardinal
+7,Hundred,Jakhat,מֵאָה,Me'a,Numeral - Definite - Cardinal
+8,Nine,Ko,תִּשְׁעָה,Tish'a,Numeral - Definite - Cardinal
+9,Ninety,Somko,תִּשְׁעִים,Tish'im,Numeral - Definite - Cardinal
+10,One,Khat,אֶחָד,Echad,Numeral - Definite - Cardinal
+11,Seven,Sagi,שִׁבְעָה,Shiv'a,Numeral - Definite - Cardinal
+12,Seventy,Somsagi,שִׁבְעִים,Shiv'im,Numeral - Definite - Cardinal
+13,Six,gup,שִׁשָּׁה,Shisha,Numeral - Definite - Cardinal
+14,Sixty,Somgup,שִׁשִּׁים,Shishim,Numeral - Definite - Cardinal
+15,Ten,Som,עֲשָׂרָה,Asara,Numeral - Definite - Cardinal
+16,Ten thousand,Sangsomkhat,עֲשֶׂרֶת אֲלָפִים,Aseret Alafim,Numeral - Definite - Cardinal
+17,Thirty,Somthum,שְׁלוֹשִׁים,Shloshim,Numeral - Definite - Cardinal
+18,Thousand,Sangkhat,אֶלֶף,Elef,Numeral - Definite - Cardinal
+19,Three,Thum,שְׁלוֹשָׁה,Shlosha,Numeral - Definite - Cardinal
+20,Twenty,Somni,עֶשְׂרִים,Esrim,Numeral - Definite - Cardinal
+21,Two,Ni,שְׁנַיִם,Shnayim,Numeral - Definite - Cardinal
+22,Fifth,angana,חֲמִישִׁי,Chamishi,Numeral - Definite - Ordinal
+23,First,Akhatna,רִאשׁוֹן,Rishon,Numeral - Definite - Ordinal
+24,Fourth,Alina,רְבִיעִי,Revi'i,Numeral - Definite - Ordinal
+25,Last,acheina,אַחֲרוֹן,Acharon,Numeral - Definite - Ordinal
+26,Next,Aban,הַבָּא,Haba,Numeral - Definite - Ordinal
+27,Second,anina,שֵׁנִי,Sheni,Numeral - Definite - Ordinal
+28,Tenth,Asomna,עֲשִׂירִי,Asiri,Numeral - Definite - Ordinal
+29,Third,Athumna,שְׁלִישִׁי,Shlishi,Numeral - Definite - Ordinal
+30,Double,Nikop,כָּפוּל,Kaful,Numeral - Definite - Multiplicative
+31,Single,changkhat,יָחִיד,Yachid,Numeral - Definite - Multiplicative
+32,Threefold,Thumtahkop,מְשֻׁלָּשׁ,Meshulash,Numeral - Definite - Multiplicative
+33,Triple,Thumkop,מְשֻׁלָּשׁ,Meshulash,Numeral - Definite - Multiplicative
+34,Twofold,Nitahkop,כָּפוּל,Kaful,Numeral - Definite - Multiplicative
+35,A few,Lhomchakhat,מְעַטִּים,Me'atim,Numeral - Indefinite
+36,A little,Neochakhat/Sikilit,קְצָת,Ktzat,Numeral - Indefinite
+37,All,Abon na,הַכֹּל,Hakol,Numeral - Indefinite
+38,Any,Neokhat,כָּלְשֶׁהוּ,Kolshehu,Numeral - Indefinite
+39,Certain,Hetchen,מְסֻיָּם,Mesuyam,Numeral - Indefinite
+40,Enough,Aphabepseo,מַסְפִּיק,Maspik,Numeral - Indefinite
+41,Few,Lhomcha,מְעַטִּים,Me'atim,Numeral - Indefinite
+42,Little,Neocha,מְעַט,Me'at,Numeral - Indefinite
+43,Many,Tamtah,רַבִּים,Rabim,Numeral - Indefinite
+44,Most,Atamthei pen,רֹב,Rov,Numeral - Indefinite
+45,Much,Tamdiu,הַרְבֵּה,Harbe,Numeral - Indefinite
+46,No,E eh/ umlou,לֹא,Lo,Numeral - Indefinite
+47,Plenty of,Tampitah,הַרְבֵּה,Harbe,Numeral - Indefinite
+48,Several,Nadeijat jat,מִסְפָּר,Mispar,Numeral - Indefinite
+49,Some,Themkhat,קְצָת,Ktzat,Numeral - Indefinite
+50,Sufficient,Alhingding kham,מַסְפִּיק,Maspik,Numeral - Indefinite
+51,Whole,Abonchang keija,שָׁלֵם,Shalem,Numeral - Indefinite
+52,Each,Khat le khat,כָּל אֶחָד,Kol Echad,Numeral - Distributive
+53,Either,khatjosang,אֶחָד מִשְּׁנַיִם,Echad Mishnayim,Numeral - Distributive
+54,Every,Ebon-uva,כָּל,Kol,Numeral - Distributive
+55,Half,Akehkhat,חֲצִי,Chatzi,Numeral - Distributive
+56,Neither,khatcha,אַף אֶחָד,Af Echad,Numeral - Distributive
