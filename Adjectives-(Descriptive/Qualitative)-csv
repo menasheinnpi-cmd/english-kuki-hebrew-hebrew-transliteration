@@ -1,23 +1,22 @@
-*Types of Adjectives*
+*Adjectives(Descriptive/Qualitative)*
 
 No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 
-*Appearance & Size*
-*• Size:*
-1,Attractive,Deiumtah,מוֹשֵׁךְ,Moshech,Descriptive - Appearance
-2,Beautiful,Ahoi,יָפֶה,Yafe,Descriptive - Appearance
-3,Elegant,Umchan hoi,אֵלֶגַנְטִי,Eleganti,Descriptive - Appearance
-4,Glamorous,Deiumval,זוֹהֵר,Zoher,Descriptive - Appearance
-5,Messy,Athangdehduh,מְבֻלְגָּן,Mevulgan,Descriptive - Appearance
-6,Neat,Akitupsel,מְסֻדָּר,Mesudar,Descriptive - Appearance
-7,Plain,Beichakhen,פָּשׁוּט,Pashut,Descriptive - Appearance
-8,Rugged,Ngaplal neilou,מְחֻסְפָּס,Mechuspas,Descriptive - Appearance
-9,Scruffy,kituplou,מְרֻשָּׁל,Merushal,Descriptive - Appearance
-10,Shabby,Chavei/donlou va um,מְרֻפָּט,Merupat,Descriptive - Appearance
-11,Spotless,Thengsel,נָקִי לְגַמְרֵי,Naki Le'gamrei,Descriptive - Appearance
-12,Ugly,Amelse,מְכֹעָר,Mecho'ar,Descriptive - Appearance
+*Size*
+1,Big,Alen,גָּדוֹל,Gadol,Descriptive - Size
+2,Gigantic,Alentah,עֲנָקִי,Anaki,Descriptive - Size
+3,Huge,Tamtah,עֲנָק,Anak,Descriptive - Size
+4,Microscopic,microscop bouva kimuthei,מִיקְרוֹסְקוֹפִּי,Mikroskopi,Descriptive - Size
+5,Minuscule,Aneotah,מִזְעָרִי,Miz'ari,Descriptive - Size
+6,Petite,Anemtah,קְטַנְטֹנֶת,Ktantonet,Descriptive - Size
+7,Short,Achom,נָמוּךְ,Namuch,Descriptive - Size
+8,Small,Aneo,קָטָן,Katan,Descriptive - Size
+9,Tall,Asang,גָּבוֹהַּ,Gavoha,Descriptive - Size
+10,Tiny,Lhomcha,זָעִיר,Za'ir,Descriptive - Size
+11,Towering,Sangpitah,מִתְנַשֵּׂא,Mitnase,Descriptive - Size
+12,Vast,Munlentah,עָצוּם,Atzum,Descriptive - Size
 
-*• Shape:* 
+*Shape*
 1,Crooked,Akon,עָקֹם,Akom,Descriptive - Shape
 2,Curved,Alum-makon,מְעֻקָּל,Me'ukal,Descriptive - Shape
 3,Flat,Anamsel,שָׁטוּחַ,Sh'tuach,Descriptive - Shape
@@ -31,8 +30,8 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Straight,Ajangpet,יָשָׁר,Yashar,Descriptive - Shape
 12,Wide,Alitdan,רָחָב,Rachav,Descriptive - Shape
 
-*• Appearance:* 
-1,Attractive,Deiumtah,מוֹשֵׁךְ,Moshech,Descriptive - Appearance
+*Appearance*
+,Attractive,Deiumtah,מוֹשֵׁךְ,Moshech,Descriptive - Appearance
 2,Beautiful,Ahoi,יָפֶה,Yafe,Descriptive - Appearance
 3,Elegant,Umchan hoi,אֵלֶגַנְטִי,Eleganti,Descriptive - Appearance
 4,Glamorous,Deiumval,זוֹהֵר,Zoher,Descriptive - Appearance
@@ -45,8 +44,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Spotless,Thengsel,נָקִי לְגַמְרֵי,Naki Le'gamrei,Descriptive - Appearance
 12,Ugly,Amelse,מְכֹעָר,Mecho'ar,Descriptive - Appearance
 
-*Color & Light*
-*• Colors:* 
+*Color*
 1,Amber,Sumeng rong,עַנְבָּר,Anbar,Descriptive - Color
 2,Black,Avom,שָׁחֹר,Shachor,Descriptive - Color
 3,Blue,Vaanrong,כָּחֹל,Kachol,Descriptive - Color
@@ -62,7 +60,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 13,White,Akang,לָבָן,Lavan,Descriptive - Color
 14,Yellow,Ankam rong,צָהֹב,Tzahov,Descriptive - Color
 
-*• Light & Clarity:*
+*Light & Clarity*
 1,Bright,Avah,בָּהִיר,Bahir,Descriptive - Light & Clarity
 2,Dark,Muthim,חָשׁוּךְ,Chashuch,Descriptive - Light & Clarity
 3,Dim,Athim,עָמוּם,Amum,Descriptive - Light & Clarity
@@ -76,8 +74,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Transparent,Kimupei,שָׁקוּף,Shakuf,Descriptive - Light & Clarity
 12,Vivid,Ahina kicheh,חַי,Chai,Descriptive - Light & Clarity
 
-*Personality, Emotion & Behavior*
-*• Positive Traits:* 
+*Positive Traits*
 1,Ambitious,Tupledoinei,שַׁאֲפְתָן,Sha'aftan,Descriptive - Positive Traits
 2,Brave,Ahangsan,אַמִּיץ,Amitz,Descriptive - Positive Traits
 3,Cheerful,Mikipasahthem,עַלִּיז,Aliz,Descriptive - Positive Traits
@@ -91,7 +88,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Polite,Umchanhoi,מְנֻמָּס,Menumas,Descriptive - Positive Traits
 12,Witty,Mantohvah,שְׁנוּן,Shenun,Descriptive - Positive Traits
 
-*• Negative Traits:* 
+*Negative Traits*
 1,Arrogant,Thangthiphat,יָהִיר,Yahir,Descriptive - Negative Traits
 2,Cowardly,Mikivenghat,פַּחְדָן,Pachdan,Descriptive - Negative Traits
 3,Cruel,suganthei,אַכְזָרִי,Achzari,Descriptive - Negative Traits
@@ -105,7 +102,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Selfish,Michip,אֶגוֹאִיסְט,Egoist,Descriptive - Negative Traits
 12,Stubborn,Seingailou,עַקְשָׁן,Akshan,Descriptive - Negative Traits
 
-*• Emotions & Moods:* 
+*Emotions & Moods*
 1,Angry,Lunghan na,כּוֹעֵס,Ko'es,Descriptive - Emotions & Moods
 2,Anxious,henomval,חָרֵד,Chared,Descriptive - Emotions & Moods
 3,Calm,Heinem/thipchet,רָגוּעַ,Ragu'a,Descriptive - Emotions & Moods
@@ -118,9 +115,8 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 10,Proud,kilitsah,גֵּאֶה,Ge'e,Descriptive - Emotions & Moods
 11,Sad,Lhasetna,עָצוּב,Atzuv,Descriptive - Emotions & Moods
 12,Thrilled,Kipahval,נִלְהָב,Nilhav,Descriptive - Emotions & Moods
-*Touch, Texture & Temperature*
 
-*• Texture:*
+*Texture*
 1,Blunt,Amol,קֵהֶה,Kehe,Descriptive - Texture
 2,Bumpy,Phonthethu,מְהַמֵּר,Mehamer,Descriptive - Texture
 3,Coarse,Nambehlou,גַּס,Gas,Descriptive - Texture
@@ -135,7 +131,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 12,Sticky,Sasah,דָּבִיק,Davik,Descriptive - Texture
 13,Wooden,Thinga kon,מֵעֵץ,Me'etz,Descriptive - Texture
 
-*• Temperature & Moisture:*
+*Temperature*
 1,Boiling,Asou,רוֹתֵחַ,Roteach,Descriptive - Temperature
 2,Cold,Adap,קַר,Kar,Descriptive - Temperature
 3,Cool,Adapheo,קָרִיר,Karir,Descriptive - Temperature
@@ -148,23 +144,22 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 10,Scorching,Asaval,לוֹהֵט,Lohet,Descriptive - Temperature
 11,Warm,Alum,חָמִים,Chamim,Descriptive - Temperature
 12,Wet,Ache,רָטֹב,Ratov,Descriptive - Temperature
-*Taste & Smell*
 
-*• Taste:* 
-1,Bitter,Akha,מַר,Mar,Descriptive - Taste & Smell
-2,Bland,Atuilou,תָּפֵל,Tafel,Descriptive - Taste & Smell
-3,Fresh,Athahleh,טָרִי,Tari,Descriptive - Taste & Smell
-4,Rich,Ahousa,עָשִׁיר,Ashir,Descriptive - Taste & Smell
-5,Salty,A el,מָלוּחַ,Maluach,Descriptive - Taste & Smell
-6,Savory,Elthim,מָלוּחַ,Maluach,Descriptive - Taste & Smell
-7,Sour,Athuh,חָמוּץ,Chamutz,Descriptive - Taste & Smell
-8,Spicy,Athah,חָרִיף,Charif,Descriptive - Taste & Smell
-9,Stale,Aluisa,יָשָׁן,Yashan,Descriptive - Taste & Smell
-10,Sweet,Alhum,מָתוֹק,Matok,Descriptive - Taste & Smell
-11,Tangy,Athuhthim,חָמוּץ,Chamutz,Descriptive - Taste & Smell
-12,Zesty,Tuival,חָרִיף,Charif,Descriptive - Taste & Smell
+*Taste*
+1,Bitter,Akha,מַר,Mar,Descriptive - Taste
+2,Bland,Atuilou,תָּפֵל,Tafel,Descriptive - Taste
+3,Fresh,Athahleh,טָרִי,Tari,Descriptive - Taste
+4,Rich,Ahousa,עָשִׁיר,Ashir,Descriptive - Taste
+5,Salty,A el,מָלוּחַ,Maluach,Descriptive - Taste
+6,Savory,Elthim,מָלוּחַ,Maluach,Descriptive - Taste
+7,Sour,Athuh,חָמוּץ,Chamutz,Descriptive - Taste
+8,Spicy,Athah,חָרִיף,Charif,Descriptive - Taste
+9,Stale,Aluisa,יָשָׁן,Yashan,Descriptive - Taste
+10,Sweet,Alhum,מָתוֹק,Matok,Descriptive - Taste
+11,Tangy,Athuhthim,חָמוּץ,Chamutz,Descriptive - Taste
+12,Zesty,Tuival,חָרִיף,Charif,Descriptive - Taste
 
-*• Smell:* 
+*Smell*
 1,Aromatic,Ngailutnam,אֲרוֹמָטִי,Aromati,Descriptive - Smell
 2,Earthy,Leisetnam,אַדְמָתִי,Admati,Descriptive - Smell
 3,Floral,Pahcha a kijempah,פִּרְחוֹנִי,Pirchoni,Descriptive - Smell
@@ -178,8 +173,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Smoky,Berikhunam,מְעֻשָּׁן,Me'ushan,Descriptive - Smell
 12,Stinky,Namse,מַסְרִיחַ,Masriach,Descriptive - Smell
 
-*Sound*
-*Volume & Tone:* 
+*Sound - Volume & Tone*
 1,Deafening,ginhatval,מַחֲרִישׁ אָזְנַיִם,Macharish Oznayim,Descriptive - Sound - Volume & Tone
 2,Harsh,Ngaihahsa,צוֹרֵם,Tsorem,Descriptive - Sound - Volume & Tone
 3,Loud,Ahagin,רָם,Ram,Descriptive - Sound - Volume & Tone
@@ -193,8 +187,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Silent,Thip-in,שָׁקֵט,Shaket,Descriptive - Sound - Volume & Tone
 12,Soothing,Misuntettut a pao,מַרְגִּיעַ,Margi'a,Descriptive - Sound - Volume & Tone
 
-*Age, Time & Condition*
-*• Age & Speed:* 
+*Age & Speed*
 1,Ancient,Golluilaija,עַתִּיק,Atik,Descriptive - Age & Speed
 2,Antique,Thillui,עַתִּיק,Atik,Descriptive - Age & Speed
 3,Elderly,Ahenho,קָשִׁישׁ,Kashish,Descriptive - Age & Speed
@@ -208,7 +201,7 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Sluggish,Nomheo cha che,אִטִּי,Iti,Descriptive - Age & Speed
 12,Young,Khangthah,צָעִיר,Tza'ir,Descriptive - Age & Speed
 
-*• Condition & Quality:*
+*Condition & Quality*
 1,Bad,Ase,רַע,Ra,Descriptive - Condition & Quality
 2,Broken,Akeh,שָׁבוּר,Shavur,Descriptive - Condition & Quality
 3,Cheap,Amanbei,זוֹל,Zol,Descriptive - Condition & Quality
@@ -222,5 +215,3 @@ No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
 11,Rich,Ahousa,עָשִׁיר,Ashir,Descriptive - Condition & Quality
 12,Sick,Adamlou,חוֹלֶה,Chole,Descriptive - Condition & Quality
 13,Sturdy,Tahlheng,חָזָק,Chazak,Descriptive - Condition & Quality
-
-_("The *loud* music filled the small room." = Music ahagindan chu Insung neocha akithong leo ve.)_
