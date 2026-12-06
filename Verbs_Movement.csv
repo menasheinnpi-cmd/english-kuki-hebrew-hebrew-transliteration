@@ -1,0 +1,55 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,climb,Kaltou,לְטַפֵּס,Letapes,Verbs - Movement - Walking & Locomotion
+2,crawl,Toi,לִזְחֹל,Lizchol,Verbs - Movement - Walking & Locomotion
+3,dance,Lam,לִרְקֹד,Lirkod,Verbs - Movement - Walking & Locomotion
+4,drive,Tol,לִנְהֹג,Linhog,Verbs - Movement - Walking & Locomotion
+5,jog,Kisuhal,לָרוּץ קַל,Larutz Kal,Verbs - Movement - Walking & Locomotion
+6,limp,Kibai,לִצְלֹעַ,Litzloa,Verbs - Movement - Walking & Locomotion
+7,march,Kijot,לִצְעֹד,Litzod,Verbs - Movement - Walking & Locomotion
+8,ride,Gatou,לִרְכֹּב,Lirkov,Verbs - Movement - Walking & Locomotion
+9,run,Lhei,לָרוּץ,Larutz,Verbs - Movement - Walking & Locomotion
+10,sprint,Akinano,לִסְפְּרִינְט,Lisprint,Verbs - Movement - Walking & Locomotion
+11,stroll,Nomtah avah,לְטַיֵּל,Letayel,Verbs - Movement - Walking & Locomotion
+12,tiptoe,Kengmuh a din,לָלֶכֶת עַל קְצוֹת הָאֶצְבָּעוֹת,Lalechet Al Ktzot Ha'etzbaot,Verbs - Movement - Walking & Locomotion
+13,walk,Che,לָלֶכֶת,Lalechet,Verbs - Movement - Walking & Locomotion
+14,dive,Kikho lut,לִצְלֹל,Litzlol,Verbs - Movement - Jumping & Airborne
+15,hop,Kichom pheleng,לְקַפֵּץ,Lekapetz,Verbs - Movement - Jumping & Airborne
+16,jump,Achom,לִקְפֹּץ,Likpotz,Verbs - Movement - Jumping & Airborne
+17,leap,chomdoh,לְזַנֵּק,Lezanek,Verbs - Movement - Jumping & Airborne
+18,skip,Vahle/Dalhah,לְדַלֵּג,Ledaleg,Verbs - Movement - Jumping & Airborne
+19,vault,kichomdoh,לְקַפֵּץ מֵעַל,Lekapetz Me'al,Verbs - Movement - Jumping & Airborne
+20,bend,Nemsah,לְהִתְכּוֹפֵף,Lehitkofef,Verbs - Movement - Posture & Body Shifts
+21,crouch,Kengnia kingap a tou,לְהִתְכּוֹפֵף,Lehitkofef,Verbs - Movement - Posture & Body Shifts
+22,kneel,Dilsu,לִכְרֹעַ,Lichroa,Verbs - Movement - Posture & Body Shifts
+23,lean,Kingai,לְהִשָּׁעֵן,Lehishaen,Verbs - Movement - Posture & Body Shifts
+24,sit,Tou,לָשֶׁבֶת,Lashevet,Verbs - Movement - Posture & Body Shifts
+25,squat,Toukon,לִכְרֹעַ,Lichroa,Verbs - Movement - Posture & Body Shifts
+26,stand,Ding,לַעֲמֹד,La'amod,Verbs - Movement - Posture & Body Shifts
+27,stretch,kijijang,לְהִתְמַתֵּחַ,Lehitmateach,Verbs - Movement - Posture & Body Shifts
+28,build,Sahdi,לִבְנוֹת,Livnot,Verbs - Movement - Hands Arms & Force
+29,carry,Choi,לָשֵׂאת,Laset,Verbs - Movement - Hands Arms & Force
+30,catch,Mat/Aman,לִתְפֹּס,Litpos,Verbs - Movement - Hands Arms & Force
+31,clap,Akhut-abenge,לִמְחֹא כַּף,Limchoa Kaf,Verbs - Movement - Hands Arms & Force
+32,grab,Mat/Tuh,לִתְפֹּס,Litpos,Verbs - Movement - Hands Arms & Force
+33,lift,Dom/Dop,לְהָרִים,Leharim,Verbs - Movement - Hands Arms & Force
+34,pull,Kai,לִמְשֹׁךְ,Limshoch,Verbs - Movement - Hands Arms & Force
+35,push,Sot/Son,לִדְחֹף,Lidchof,Verbs - Movement - Hands Arms & Force
+36,tap,Olcha a tham,לְהַקִּישׁ,Lehakish,Verbs - Movement - Hands Arms & Force
+37,throw,Se/Asep,לִזְרֹק,Lizrok,Verbs - Movement - Hands Arms & Force
+38,wave,Khutavei,לְנַפְנֵף,Lenafnef,Verbs - Movement - Hands Arms & Force
+39,roll,Akipei,לְהִתְגַּלְגֵּל,Lehitgalgel,Verbs - Movement - Turns Spins & Whole-Body Motion
+40,shake,Loh,לְנַעֵר,Lenaer,Verbs - Movement - Turns Spins & Whole-Body Motion
+41,slide,Kithol tohsel,לְהַחֲלִיק,Lehachlik,Verbs - Movement - Turns Spins & Whole-Body Motion
+42,spin,Pei,לְהִסְתּוֹבֵב,Lehistovev,Verbs - Movement - Turns Spins & Whole-Body Motion
+43,swim,zep,לִשְׂחוֹת,Lischot,Verbs - Movement - Turns Spins & Whole-Body Motion
+44,turn,Kihei,לִפְנוֹת,Lifnot,Verbs - Movement - Turns Spins & Whole-Body Motion
+45,twist,Heitoh,לְסוֹבֵב,Lesovev,Verbs - Movement - Turns Spins & Whole-Body Motion
+46,blink,Mit singloicheng,לְמַצְמֵץ,Lematzmetz,Verbs - Movement - Face Head & Small Motions
+47,chew,Lhaidi,לִלְעֹס,Lilos,Verbs - Movement - Face Head & Small Motions
+48,nod,Akhasu,לְהַנְהֵן,Lehanhen,Verbs - Movement - Face Head & Small Motions
+49,shrug,Helou dan a um,לְהִתְנַעֵר,Lehitnaer,Verbs - Movement - Face Head & Small Motions
+50,smile,Ameheo,לְחַיֵּךְ,Lechayech,Verbs - Movement - Face Head & Small Motions
+51,swallow,wal,לִבְלֹעַ,Livloa,Verbs - Movement - Face Head & Small Motions
+52,think,Geldi,לַחֲשֹׁב,Lachshov,Verbs - Movement - Face Head & Small Motions
+53,wink,Mitphelep,לִקְרֹץ,Likrotz,Verbs - Movement - Face Head & Small Motions
+54,yawn,Haow,לְפַהֵק,Lefahek,Verbs - Movement - Face Head & Small Motions
