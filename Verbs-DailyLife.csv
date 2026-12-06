@@ -1,0 +1,47 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,clean,atheng,לְנַקּוֹת,Lenakot,Verbs - Cleaning & Household Chores
+2,dry,Thehgot/Sahgot,לְיַבֵּשׁ,Leyabesh,Verbs - Cleaning & Household Chores
+3,fold,Lheptup,לְקַפֵּל,Lekapel,Verbs - Cleaning & Household Chores
+4,iron,Tahnam,לְגַהֵץ,Legahetz,Verbs - Cleaning & Household Chores
+5,mop,Jutngem,לִשְׁטֹף,Lishtof,Verbs - Cleaning & Household Chores
+6,rinse,Hehgot,לִשְׁטֹף,Lishtof,Verbs - Cleaning & Household Chores
+7,scrub,Notvalsel,לְקַרְצֵף,Lekartzef,Verbs - Cleaning & Household Chores
+8,sweep,Thehngem,לְטַאְטֵא,Letate,Verbs - Cleaning & Household Chores
+9,vacuum,Chopthengsah,לִשְׁאֹב,Lishov,Verbs - Cleaning & Household Chores
+10,wash,Soptheng,לִשְׁטֹף,Lishtof,Verbs - Cleaning & Household Chores
+11,wipe,Thehtheng,לְנַגֵּב,Lenagev,Verbs - Cleaning & Household Chores
+12,bake,Hulmindi,לֶאֱפוֹת,Le'efot,Verbs - Cooking & Food Prep
+13,boil,Saosatdi,לְהַרְתִּיחַ,Lehartiach,Verbs - Cooking & Food Prep
+14,cook,Hondi,לְבַשֵּׁל,Levashel,Verbs - Cooking & Food Prep
+15,drink,don-in,לִשְׁתּוֹת,Lishtot,Verbs - Cooking & Food Prep
+16,eat,nehdi,לֶאֱכֹל,Le'echol,Verbs - Cooking & Food Prep
+17,fry,Kang-in,לְטַגֵּן,Letagen,Verbs - Cooking & Food Prep
+18,knead,Meh-in,לָלוּשׁ,Lalush,Verbs - Cooking & Food Prep
+19,peel,Ahoh-hetngemdi,לְקַלֵּף,Lekalef,Verbs - Cooking & Food Prep
+20,pour,Sung-in,לִמְזֹג,Limzog,Verbs - Cooking & Food Prep
+21,slice,Atkehdi,לִפְרֹס,Lifros,Verbs - Cooking & Food Prep
+22,stir,choh-in,לְעַרְבֵּב,Le'arbev,Verbs - Cooking & Food Prep
+23,whisk,Chohnang-in,לִטְרֹף,Litrof,Verbs - Cooking & Food Prep
+24,build,Sahdi,לִבְנוֹת,Livnot,Verbs - Hands-On & Manual Actions
+25,button,aKil na kil-in,לִרְכֹּס,Lirchos,Verbs - Hands-On & Manual Actions
+26,carry,Choi-in,לָשֵׂאת,Laset,Verbs - Hands-On & Manual Actions
+27,close,khadi,לִסְגֹּר,Lisgor,Verbs - Hands-On & Manual Actions
+28,draw,sem-in,לְצַיֵּר,Letzayer,Verbs - Hands-On & Manual Actions
+29,fix,suhtohdi,לְתַקֵּן,Letaken,Verbs - Hands-On & Manual Actions
+30,lift,Domdoh-in,לְהָרִים,Leharim,Verbs - Hands-On & Manual Actions
+31,measure,Tetoh-in,לִמְדֹּד,Limdod,Verbs - Hands-On & Manual Actions
+32,open,hondi,לִפְתֹּחַ,Liftoach,Verbs - Hands-On & Manual Actions
+33,pack,Kigot in,לֶאֱרֹז,Le'eroz,Verbs - Hands-On & Manual Actions
+34,pull,Loi-in,לִמְשֹׁךְ,Limshoch,Verbs - Hands-On & Manual Actions
+35,push,Son-in,לִדְחֹף,Lidchof,Verbs - Hands-On & Manual Actions
+36,sharpen,Suijum,לְחַדֵּד,Lechaded,Verbs - Hands-On & Manual Actions
+37,tie,Khit in,לִקְשֹׁר,Likshor,Verbs - Hands-On & Manual Actions
+38,unpack,Lhemlhan,לִפְרֹק,Lifrok,Verbs - Hands-On & Manual Actions
+39,write,jih-in,לִכְתֹּב,Lichtov,Verbs - Hands-On & Manual Actions
+40,brush,Not-in,לְצַחְצֵחַ,Letzachtzeach,Verbs - Daily Routine & Personal Care
+41,comb,Pot-in,לְסָרֵק,Lesarek,Verbs - Daily Routine & Personal Care
+42,get dressed,Gakiah-in,לְהִתְלַבֵּשׁ,Lehitlabesh,Verbs - Daily Routine & Personal Care
+43,get up,Dingdoh-in,לָקוּם,Lakum,Verbs - Daily Routine & Personal Care
+44,put on,Kibu-in/kiah-in,לִלְבֹּשׁ,Lilvosh,Verbs - Daily Routine & Personal Care
+45,take off,Ladoh-in,לְהוֹרִיד,Lehorid,Verbs - Daily Routine & Personal Care
+46,wake up,Thou-in,לְהִתְעוֹרֵר,Lehit'orer,Verbs - Daily Routine & Personal Care
