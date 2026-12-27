@@ -1,0 +1,40 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,Train station,Train kingahna,תַּחֲנַת רַכֶּבֶת,Tachanat rakevet,Vocabulary - Train Station
+2,Train,Train,רַכֶּבֶת,Rakevet,Vocabulary - Train Station
+3,Platform,Train lutnakom,רְצִיף,Ratsif,Vocabulary - Train Station
+4,Track / Rail,Train lampi,מְסִילָה,Mesila,Vocabulary - Train Station
+5,Ticket,Train Ticket,כַּרְטִיס,Kartis,Vocabulary - Train Station
+6,Public transit smart card,Mipi Chile vale na Card,רַב-קַו,Rav-Kav,Vocabulary - Train Station
+7,Ticket machine,Ticket kahna machine,מְכוֹנַת כַּרְטִיסִים,Mechonat kartisim,Vocabulary - Train Station
+8,Ticket booth / Counter,Tiket kah namun,קּוּפָּה,Kupa,Vocabulary - Train Station
+9,Schedule / Timetable,Aphat ho kijih na,לוּחַ זְמַנִּים,Luach zmanim,Vocabulary - Train Station
+10,Departure / Exit,Potdoh na,יְצִיאָה,Yetsi'a,Vocabulary - Train Station
+11,Arrival,Hunglhun na mun,הַגָּעָה,Haga'a,Vocabulary - Train Station
+12,Seat,Train sunga touna,מוֹשָׁב,Moshav,Vocabulary - Train Station
+13,Luggage,Vonpoh na ho,כְּבוּדָה / מִטְעָן,Kvuda / Mit'an,Vocabulary - Train Station
+14,Passenger,Asunga touho,נוֹסֵעַ / נוֹסַעַת,Nose'a (m) / Nosa'at (f),Vocabulary - Train Station
+15,Inspector / Conductor,Ticket check bolho,פַּקָּח / כַּרְטִיסָן,Pakakh / Kartisan,Vocabulary - Train Station
+16,Restrooms,Pampotna,שֵׁרוּתִים,Sherutim,Vocabulary - Train Station
+17,Where are the ticket machines?,Ticket kahna machine hoija um ham?,איפה מכונות הכרטיסים?,Eifo mekhonot ha-kartisim?,Phrases - Buying Tickets & Paying
+18,Where can I buy a ticket?,Hoija ticket kakah diham?,איפה אפשר לקנות כרטיס?,Eifo efshar liknot kartis?,Phrases - Buying Tickets & Paying
+19,I want a ticket to...,Kin ..... chan nadi train tiket kadeije,אני רוצה כרטיס ל...,Ani rotze [m] / rotza [f] kartis le...,Phrases - Buying Tickets & Paying
+20,One-way ticket,Chelang dibou ticket,כרטיס לכיוון אחד,Kartis le-kivun echad,Phrases - Buying Tickets & Paying
+21,Round-trip ticket,Chelang le hungkile langa di ticket,כרטיס הלוך ושוב,Kartis halokh va-shov,Phrases - Buying Tickets & Paying
+22,How much does it cost to...?,.... chan nadi ticket man ijat ham?,כמה זה עולה ל...?,Kama ze oleh le...?,Phrases - Buying Tickets & Paying
+23,Can I load a Rav-Kav card here?,Hilaija hi Rav card sum kathun thei diham?,אפשר להטעין כאן רב-קו?,Efshar lehat'in kan Rav-Kav?,Phrases - Buying Tickets & Paying
+24,Excuse me, where is the train station?,Ngaidam, Train kingah na hoilai ham?,סליחה, איפה תחנת הרכבת?,Slicha, eifo takhanat ha-rakevet?,Phrases - Asking for Directions & Platforms
+25,Which platform is the train to...?,..... chan chena dinga lutnakom hoilai ham?,באיזה רציף הרכבת ל...?,Be-eize ratzif ha-rakevet le...?,Phrases - Asking for Directions & Platforms
+26,Is this the right platform for...?,Hiche lai mun hi ... chena dinga alutnakom hinam?,זה הרציף הנכון ל...?,Ze ha-ratzif ha-nakhon le...?,Phrases - Asking for Directions & Platforms
+27,Does this train stop at...?,Hiche train hi ..... a kinga ding ham?,הרכבת הזאת עוצרת ב...?,Ha-rakevet ha-zot otzeret be...?,Phrases - Asking for Directions & Platforms
+28,Where do I change trains for...?,..... kache nadinga hoilaija train kakhel pa diham?,איפה אני מחליף רכבת ל...?,Eifo ani makhlif [m] / makhlifa [f] rakevet le...?,Phrases - Asking for Directions & Platforms
+29,Where are the restrooms?,Pampot na hoilai ham?,איפה השירותים?,Eifo ha-sherutim?,Phrases - Asking for Directions & Platforms
+30,When is the next train?,Aban na train itih hidi ham?,מתי הרכבת הבאה,Matai ha-rakevet ha-ba'a?,Phrases - Schedules, Delays & Announcements
+31,What time does the train leave?,Itih phat leh train kipat doh diham?,באיזו שעה יוצאת הרכבת,Be-eizo sha'a yotzet ha-rakevet?,Phrases - Schedules, Delays & Announcements
+32,What time is the last train?,Akichei na pen train itih phat ham?,באיזו שעה הרכבת האחרונה?,Be-eizo sha'a ha-rakevet ha-akharona?,Phrases - Schedules, Delays & Announcements
+33,The train is delayed / running late.,Train hungvaigei di ahi.,הרכבת מאחרת.,Ha-rakevet me'akheret.,Phrases - Schedules, Delays & Announcements
+34,The trip/train has been cancelled.,Iche nadiu train akisuhai tai.,הנסיעה בוטלה.,Ha-nesi'a butla.,Phrases - Schedules, Delays & Announcements
+35,The next station is...,Aban na train hi....,התחנה הבאה היא...,Ha-tachana ha-ba'a hi...,Phrases - Schedules, Delays & Announcements
+36,Excuse me / Sorry,Ngaidam,סליחה,Slicha,Phrases - Helpful Polite Words
+37,Please / You're welcome,Kahin lem uve,בבקשה,Bevakasha,Phrases - Helpful Polite Words
+38,Thank you very much,Kakipah val le,תודה רבה,Toda raba,Phrases - Helpful Polite Words
+39,Yes / No,Henge/ ngailou.,כן / לא,Ken / Lo,Phrases - Helpful Polite Words
