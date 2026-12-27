@@ -1,0 +1,37 @@
+No,English,Kuki,Hebrew,Hebrew-Transliteration,Category
+1,Taxi,Taxi,מוֹנִית,Monit,Vocabulary - Taxi Station
+2,Taxi station / stand,Taxi kingahna,תַּחֲנַת מוֹנִיּוֹת,Takhanat moniyot,Vocabulary - Taxi Station
+3,Private taxi,Mimal taxi,מוֹנִית סְפֵּיישֶׁל,Monit special,Vocabulary - Taxi Station
+4,Shared route taxi (minibus),Bus neo,מוֹנִית שֵׁרוּת,Monit sherut,Vocabulary - Taxi Station
+5,Driver,Taxi Talpa,נָהָג,Nahag,Vocabulary - Taxi Station
+6,Passenger,Texi a touho,נוֹסֵעַ,Nose'a,Vocabulary - Taxi Station
+7,Meter,Meter,מוֹנֶה,Moneh,Vocabulary - Taxi Station
+8,Luggage / Suitcase,Von pohnaho,מִזְוָודָה,Mizvadah,Vocabulary - Taxi Station
+9,Trunk (of the car),Car a vonkoina mun,בָּגָאז' / תָּא מִטְעָן,Bagazh / Ta mit'an,Vocabulary - Taxi Station
+10,Receipt,Receipt,קַבָּלָה,Kabalah,Vocabulary - Taxi Station
+11,Are you available? (to a male driver),Nang naon pet ham?,אַתָּה פָּנוּי?,Ata panui?,Phrases - Finding & Boarding a Taxi
+12,Where are you going? (driver asking you),Hoilanga nache got ham?,לְאָן? / לְאָן אַתָּה נוֹסֵעַ? / לְאָן אַתְּ נוֹסַעַת?,Le'an? / Le'an ata nose'a? [m] / Le'an at nosa'at? [f],Phrases - Finding & Boarding a Taxi
+13,To [destination] please.,(Chenadimun) chan lungset tah in.,לְ[יַעַד] בְּבַקָּשָׁה,Le-(ya'ad) bevakasha,Phrases - Finding & Boarding a Taxi
+14,To the train station:,Train kingah namun chan,לְתַחֲנַת הָרַכֶּבֶת,Le-takhanat harakevet,Phrases - Finding & Boarding a Taxi
+15,To the central station:,Bus kingahna Kimlai/munpi chan,לַתַּחֲנָה הַמֶּרְכָּזִית,La-tachana hamerkazit,Phrases - Finding & Boarding a Taxi
+16,To the hotel:,Gena Hotel chan,לַמָּלוֹן,La-malon,Phrases - Finding & Boarding a Taxi
+17,To the airport:,Len na kingah namun chan,לִשְׂדֵה הַתְּעוּפָה,Li-sdeh hate'ufah,Phrases - Finding & Boarding a Taxi
+18,Can you put the suitcase in the trunk?,Suitcase hi Car nunglanga nakoi thei di,אַתָּה יָכוֹל לָשִׂים אֶת הַמִּזְוָודָה בַּבָּגָאז'?,Ata yakhol lasim et hamizvadah ba-bagazh?,Phrases - Finding & Boarding a Taxi
+19,Get in / Hop in. (driver to you),Hungtou in,תִּכָּנֵס / תִּכָּנְסִי,Tikanes [m] / Tikansi [f],Phrases - Finding & Boarding a Taxi
+20,Turn on the meter please.,Meter hong in,תַּפְעִיל מוֹנֶה בְּבַקָּשָׁה,Taf'il moneh bevakasha,Phrases - Fares Meter & Payment
+21,By the meter.,Meter dungjuija,לְפִי מוֹנֶה,Lefi moneh,Phrases - Fares Meter & Payment
+22,How much does it cost?,Ijat nalah/man diham,כַּמָּה זֶה עוֹלֶה?,Kama ze oleh?,Phrases - Fares Meter & Payment
+23,How long is the ride?,Phat ijat lutdiham chenadi mun chan chu,כַּמָּה זְמַן הַנְּסִיעָה?,Kama zman hanesi'ah?,Phrases - Fares Meter & Payment
+24,Do you take credit cards?,Credit card a nalah ji ham?,אַתָּה מְקַבֵּל אַשְׁרַאי?,Ata mekabel ashrai?,Phrases - Fares Meter & Payment
+25,I only have cash.,Sum ma bou kala ji e,יֵשׁ לִי רַק מְזוּמָּן,Yesh li rak mezuman,Phrases - Fares Meter & Payment
+26,Do you have change for 200 shekels?,sum 200 agoi nanei am?,יֵשׁ לְךָ עוֹדֵף מִמָּאתַיִם שֶׁקֶל?,Yesh lekha odef mi-mataim shekel?,Phrases - Fares Meter & Payment
+27,Keep the change.,Aval ho chu kikoiden jeng in,תַּשְׁאִיר אֶת הָעוֹדֵף,Tash'ir et ha-odef,Phrases - Fares Meter & Payment
+28,Can I get a receipt please?,Lungset tah a Receipt neipeh theidi,אֶפְשָׁר קַבָּלָה בְּבַקָּשָׁה?,Efshar kabalah bevakasha?,Phrases - Fares Meter & Payment
+29,Straight,Jangpet na,יָשָׁר,Yashar,Phrases - Directions & Ending the Ride
+30,Right,Jetlam ma,יָמִינָה,Yaminah,Phrases - Directions & Ending the Ride
+31,Left,Veilam ma,שְׂמֹאלָה,Smolah,Phrases - Directions & Ending the Ride
+32,At the traffic light,Trafic light kom ma,בָּרַמְזוֹר,Ba-ramzor,Phrases - Directions & Ending the Ride
+33,At the roundabout / circle,Trafic kiheikon na a,בַּכִּיכָּר,Ba-kikar,Phrases - Directions & Ending the Ride
+34,Stop here please.,Lungset tah in hilai ah ngatan,תַּעֲצוֹר פֹּה בְּבַקָּשָׁה,Ta'atzor po bevakasha,Phrases - Directions & Ending the Ride
+35,Right here on the corner.,Hinai aning ah hin,מַמָּשׁ פֹּה בַּפִּינָּה,Mamash po ba-pinah,Phrases - Directions & Ending the Ride
+36,Thank you very much have a good day.,Kakipah val le nikhopha,תּוֹדָה רַבָּה יוֹם טוֹב,Toda raba yom tov,Phrases - Directions & Ending the Ride
